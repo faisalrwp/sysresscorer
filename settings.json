@@ -1,0 +1,12 @@
+{
+    "alphaV": 0.34,
+    "alphaH": 0.33,
+    "alphaT": 0.33,
+    "theme": "cosmo",
+    "graph_type": "Bar",
+    "weights": {
+        "V": 0.34,
+        "H": 0.33,
+        "T": 0.33
+    }
+}
